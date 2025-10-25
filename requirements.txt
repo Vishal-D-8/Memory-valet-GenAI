@@ -1,0 +1,8 @@
+streamlit==1.39.0
+openai==1.50.2
+PyPDF2==3.0.1
+pytesseract==0.3.10
+Pillow==10.4.0
+python-dotenv==1.0.1
+dateparser==1.2.0
+chromadb==0.5.4
